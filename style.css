@@ -1,0 +1,525 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 90%;
+    margin-inline: auto;
+}
+
+header {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("./Image/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    filter: blur(8px);
+    transform: scale(1.05);
+    z-index: -1;
+}
+
+/*navigation style*/
+.navigation{
+    width: 100%;
+    padding-top: 20px;
+    padding: 20px 0 0 10px 0;
+}
+
+.navigation .box-navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation .box-navigation .box:nth-child(1) #datetime {
+    font-size: 16px;
+    color: #fff;
+    white-space: nowrap;
+}
+
+
+.navigation .box-navigation .box:nth-child(2) ul{
+    display: flex;
+    flex-direction: row;
+}
+
+.navigation .box-navigation .box:nth-child(2) ul li{
+    list-style: none;
+    margin-left: 30px;
+}
+
+.navigation .box-navigation .box:nth-child(2) ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.navigation .box-navigation .box:nth-child(2) ul li a:hover{
+    color: cyan;
+    transition: all 0.3 ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+    -ms-transistion: all 0.3s ease;
+}
+
+.navigation .box-navigation .box:nth-child(3) {
+    display: none;
+}
+
+.navigation .box-navigation .box:nth-child(2) ul li i{
+    display: none;
+}
+
+header .welcome{
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    -webkit-transform: translate(50%, -50%);
+    -moz-transform: translate(50%, -50%);
+    -o-transform: translate(50%, -50%);
+    -ms-transform: translate(50%, -50%);
+}
+
+header .welcome .box img{
+    width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+    align-items: center;
+}
+
+header .welcome h1 {
+    color: rgb(255, 255, 255);
+    font-size: 28px;
+    text-align: center;
+    font-weight: 100;
+    letter-spacing: 10px;
+    align-items: center;
+}
+
+/*about style*/
+.about{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.about .box-about{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about .box-about .box{
+    padding-right: 50px;
+}
+
+.about .box-about .box:nth-child(1) h1{
+    font-size: 42px;
+}
+
+.about .box-about .box:nth-child(1) p{
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.about .box-about .box:nth-child(2) img{
+    width: 600px;
+    height: auto;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -o-border-radius: 10px;
+    -ms-border-radius: 10px;
+}
+
+/*famous style*/
+.famous{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: #598392;
+}
+
+.famous h1{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 58px;
+    color: white;
+}
+
+.famous .box-famous{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.famous .box-famous .box{
+    text-align: center;
+    margin-inline: 20px;
+    color: white;
+}
+
+.famous .box-famous .box h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.famous .box-famous .box p{
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.famous .box-famous .box img{
+    width: 100%;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -o-border-radius: 10px;
+    margin-bottom: 10px;
+    width: 250px;
+    height: 250px;
+}
+
+
+/*galerry style*/
+.gallery{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: #f1faee;
+}
+
+.gallery .box h1{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 36;
+}
+
+.gallery .box p{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.gallery .box-gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery .box-gallery img{
+    border-radius: 10px;
+    width: 250px;
+    height: 444px;
+    margin: 10px;
+}
+
+
+/*contact style*/
+.contact {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #598392;
+}
+
+.contact .box-contact{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   align-items: center;
+}
+
+.contact .box-contact h1{
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+
+.contact .box-contact form table tr {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact .box-contact form table tr td label {
+    font-size: 20px;
+    color: white;
+}
+
+.contact .box-contact form table tr td input{
+    padding: 15px 60px 15px 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.contact .box-contact form table tr td textarea{
+    margin-top: 10px;
+    padding: 15px 200px 200px 20px;
+}
+
+
+
+/*footer*/
+footer{
+    background-color: #f1faee;
+}
+
+footer p{
+    text-align: center;
+    padding: 20px 0 20px 0;
+}
+
+@media screen and (max-width: 1180px){
+    .about .box-about .box:nth-child(2) img{
+        width: 400px;
+    }
+
+    .gallery {
+        height: 100%;
+        padding: 50px 0 50px 0;
+    }
+}
+
+@media screen and (max-width: 900px){
+    .navigation .box-navigation .box:nth-child(2) ul{
+        display: flex;
+        position: absolute;
+        top: 50px;
+        right: 50px;
+        background-color: white;
+        width: 250px;
+        border-radius: 10px;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        -o-border-radius: 10px;
+        -ms-border-radius: 10px;
+        opacity: 0;
+        transition: all 0.3 ease;
+        -webkit-transition: all 0.3s ease;
+        -moz-transition: all 0.3s ease;
+        -o-transition: all 0.3s ease;
+        -ms-transition: all 0.3s ease;
+    }
+
+    .navigation .box-navigation .menu-navigation.menu-active ul{
+        opacity: 1;
+        top: 100px;
+    }
+
+    .navigation .box-navigation .box:nth-child(2) ul{
+        flex-direction: column;
+    }
+
+    .navigation .box-navigation .box:nth-child(2) ul li{
+        margin-top: 15px;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+    }
+
+    .navigation .box-navigation .box:nth-child(2) ul li i{
+        margin-inline: 10px;
+        font-size: 24px;
+        display: block;
+    }
+    .navigation .box-navigation .box:nth-child(2) ul li a{
+        color: black;
+    } 
+
+    .navigation .box-navigation .box:nth-child(3) {
+        display: flex;
+        align-items: center;
+    }
+
+    .navigation .box-navigation .box:nth-child(3) i{
+        font-size: 28px;
+    }
+
+    .about .box-about{
+        flex-direction: column-reverse;
+    }
+
+    .about .box-about .box:nth-child(1) {
+        text-align: center;
+        margin-top: 30px;
+        padding-right: 0px;
+    }
+    
+    .about .box-about .box:nth-child(2) img{
+        width: 300px;
+    }
+
+    .famous {
+        height: 100%;
+        padding-top: 50px;
+    }
+
+    .famous .box-famous{
+        flex-direction: column;
+    }
+
+    .famous .box-famous .box{
+        margin-bottom: 30px;
+    }
+
+
+    .famous .box-famous .box img{
+        width: 200px;
+    }
+
+    .gallery {
+        height: 100%;
+        padding: 50px 0 50px 0;
+    }
+    
+}
+
+@media screen and (max-width: 768px){
+    header .welcome h1{
+        font-size: 28px;
+    }
+
+    .about .box-about .box:nth-child(1) p{
+        font-size: 14px;
+    }
+
+    .gallery {
+        height: 100%;
+        padding: 50px 0 50px 0;
+    }
+
+    .gallery .box p{
+        font-size: 14px;
+    }
+
+    .contact{
+        height: 100%;
+        padding: 100px 0 100px 0;
+    }
+
+    .contact .box-contact{
+        flex-direction: column;
+    }
+
+    .contact .box-contact h1{
+        margin-bottom: 50px;
+    }
+    
+}
+
+@media screen and (max-width: 500px){
+    
+    .about .box-about .box:nth-child(2) img{
+        width: 250px;
+    }
+
+    .about .box-about .box:nth-child(1) h1{
+      
+        font-size: 24px;
+    }
+    .about .box-about .box:nth-child(1) p{
+        font-size: 13px;
+    }
+
+    .famous .box-famous .box img{
+        width: 250px;
+    }
+
+    .famous  .box-famous .box h1{
+        font-size: 18px;
+    }
+
+    .famous  .box-famous .box p{
+        font-size: 14px;
+    }
+
+    .contact .box-contact form table tr td input{
+        padding: 10px 50px 15px 20px;
+    }
+    
+    .contact .box-contact form table tr td textarea{
+        padding: 15px 150px 150px 20px;
+    }
+
+}
+@media screen and (max-width: 475px){
+    .navigation .box-navigation .menu.navigation{
+        right: 30px;
+    }
+
+    .navigation .box-navigation .menu-navigation.menu-active{
+        right: 30px;
+    }
+
+    header .welcome h1{
+        font-size: 20px;
+    }
+
+    .about .box-about .box:nth-child(2) img{
+        width: 200px;
+    }
+
+    .about .box-about .box:nth-child(1) h1{
+      
+        font-size: 20px;
+    }
+    .about .box-about .box:nth-child(1) p{
+        font-size: 10px;
+    }
+
+    .famous .box-famous .box img{
+        width: 200px;
+    }
+
+    .famous  .box-famous .box h1{
+        font-size: 16px;
+    }
+
+    .famous  .box-famous .box p{
+        font-size: 28px;
+    }
+
+    .contact{
+        padding: 120px 0 120px 0;
+    }
+
+    .contact .box-contact h1{
+        font-size: 40px;
+    }
+
+     .contact .box-contact form table tr td input{
+        padding: 10px 40px 15px 20px;
+    }
+    
+    .contact .box-contact form table tr td textarea{
+        padding: 15px 100px 100px 20px;
+    }
+}
